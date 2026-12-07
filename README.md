@@ -4,6 +4,13 @@
 
 Google Street View Landmark Recognition is a Deep Learning project that identifies famous landmarks from street-view images using a Convolutional Neural Network (CNN). The project is implemented in Python using PyTorch and applies transfer learning with a pre-trained model for accurate landmark classification.
 
+## problem statement, approaches and business solution 
+  Problem: Identifying landmarks from images manually can be difficult and time-consuming.
+
+Approach: Image preprocessing, augmentation, CNN transfer learning and classification.
+
+Business Solution: Potential applications in tourism, location-based services and image classification.
+
 ---
 
 ## 🚀 Features
